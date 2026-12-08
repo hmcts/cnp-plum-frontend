@@ -108,7 +108,7 @@
     "pa11y": "^9.1.1",
     "playwright": "^1.65.2",
     "prettier": "^2.8.8",
-    "react-native": "^0.87.1",
+    "react-native": "^0.88.2",
     "request": "^2.88.2",
     "sass": "^1.108.2",
     "sass-loader": "^17.1.1",
