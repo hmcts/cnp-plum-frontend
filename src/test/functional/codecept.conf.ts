@@ -6,7 +6,10 @@ setHeadlessWhen(testConfig.TestHeadlessBrowser);
 
 export const config: CodeceptJS.MainConfig = {
   name: 'functional',
-  gherkin: testConfig.Gherkin,
+  gherkin: {
+    features: './features/**/*.feature',
+    steps: ['../steps/common.ts'],
+  },
   output: '../../../functional-output/functional/reports',
   helpers: testConfig.helpers,
   tests: './src/test/functional',
@@ -19,9 +22,6 @@ export const config: CodeceptJS.MainConfig = {
       enabled: !testConfig.TestHeadlessBrowser,
     },
     retryFailedStep: {
-      enabled: true,
-    },
-    tryTo: {
       enabled: true,
     },
     screenshotOnFail: {
